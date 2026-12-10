@@ -1,5 +1,8 @@
 # FORM-20646: Resolution of Open Problems in the Theory of Fuzzy Metric Spaces
 
+[![unsolved-science PR #4889](https://img.shields.io/badge/unsolved--science-PR%20%234889-blue)](https://github.com/Okidoki9903/unsolved-science/pull/4889)
+[![Lean 4 v4.36.0](https://img.shields.io/badge/Lean%204-v4.36.0%20(Init--only)-brightgreen)](FuzzyGromovHausdorff.lean)
+
 Formal Lean 4 (`v4.36.0`, `Init`-only) and exact-arithmetic Python verification resolving two genuinely open problems from:
 
 > A. Savchenko and M. Zarichnyi, *Open problems in the theory of fuzzy metric spaces*, **Matematychni Studii** **43**(1) (2015), 110–112. DOI: [10.15330/ms.43.1.110-112](https://doi.org/10.15330/ms.43.1.110-112).
