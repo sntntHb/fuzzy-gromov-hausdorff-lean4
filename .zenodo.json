@@ -1,0 +1,16 @@
+{
+  "title": "FORM-20646: Resolution of Open Problems in the Theory of Fuzzy Metric Spaces",
+  "description": "Lean 4 (v4.36.0) resolution of Savchenko & Zarichnyi (Mat. Stud. 2015): CFM is not completable and finite fuzzy metric spaces are dense in CFM for every continuous t-norm",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Takeyama, Keito"
+    }
+  ],
+  "keywords": [
+    "Lean 4",
+    "formal verification",
+    "mathematics"
+  ]
+}
