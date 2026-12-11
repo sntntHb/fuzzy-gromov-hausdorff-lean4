@@ -3,6 +3,7 @@
 [![unsolved-science PR #4889](https://img.shields.io/badge/unsolved--science-PR%20%234889-blue)](https://github.com/Okidoki9903/unsolved-science/pull/4889)
 [![Lean 4 v4.36.0](https://img.shields.io/badge/Lean%204-v4.36.0%20(Init--only)-brightgreen)](FuzzyGromovHausdorff.lean)
 [![Verify Lean 4](https://github.com/sntntHb/fuzzy-gromov-hausdorff-lean4/actions/workflows/verify.yml/badge.svg)](https://github.com/sntntHb/fuzzy-gromov-hausdorff-lean4/actions/workflows/verify.yml)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25075956.svg)](https://doi.org/10.5281/zenodo.25075956)
 
 Formal Lean 4 (`v4.36.0`, `Init`-only) and exact-arithmetic Python verification resolving two genuinely open problems from:
 
